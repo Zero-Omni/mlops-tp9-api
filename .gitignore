@@ -1,0 +1,9 @@
+.venv
+.env
+certs
+__pycache__
+**/__pycache__
+.pytest_cache
+models/
+screenshots/
+screen_shots/

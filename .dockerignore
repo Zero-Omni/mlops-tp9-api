@@ -1,0 +1,10 @@
+.venv
+.env
+certs
+tests
+attaques
+screenshots
+screen_shots
+**/__pycache__
+api/brouillon.py
+api/main_lent.py
